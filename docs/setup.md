@@ -64,7 +64,7 @@ Use email for licensing or billing issues that need a paper trail. Replies take 
 
 ## If you do not have a subscription yet
 
-The subscription starts with a 3-day trial through Whop. Cancel before day 3 to avoid the renewal charge. The plan and trial terms are on the [pricing page](https://huntersalgo.com/pricing).
+The subscription is sold through Whop, with no free trial. Cancel any time from your Whop dashboard; access runs to the end of the period you paid for. The plan and billing terms are on the [pricing page](https://huntersalgo.com/pricing).
 
 ---
 

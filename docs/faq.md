@@ -2,7 +2,7 @@
 
 Most buyers ask the same questions about strategies, licensing and setup. I answer them honestly here.
 
-If something is missing, the [Discord](https://huntersalgo.com/discord) is the fastest way to ask, and the [contact page](https://huntersalgo.com/contact) is the next fastest. For questions about pricing (trial mechanics, refunds, billing intervals), see the [pricing page](https://huntersalgo.com/pricing).
+If something is missing, the [Discord](https://huntersalgo.com/discord) is the fastest way to ask, and the [contact page](https://huntersalgo.com/contact) is the next fastest. For questions about pricing (refunds, billing intervals), see the [pricing page](https://huntersalgo.com/pricing).
 
 Sections:
 
@@ -69,11 +69,11 @@ Any limit on how often you can transfer is in the [site FAQ](https://huntersalgo
 
 ### Is there a free trial?
 
-Yes. The subscription includes a 3-day free trial with full access to everything: the full NinjaTrader 8 library and the available TradingView versions. There are no feature tiers.
+No. There is no free trial. The subscription gives full access to everything from the first day: the full NinjaTrader 8 library and the available TradingView versions. There are no feature tiers.
 
-A payment method is required at signup through Whop. Cancel before day 3 to avoid the renewal charge.
+You can cancel any time from your Whop dashboard, and access runs to the end of the period you paid for. All sales are final once a charge posts.
 
-The plan, billing intervals and trial terms are on the [pricing page](https://huntersalgo.com/pricing).
+The plan, billing intervals and refund terms are on the [pricing page](https://huntersalgo.com/pricing).
 
 ### What happens when my subscription expires?
 

@@ -14,7 +14,7 @@ This repo is documentation only. The strategies and indicators are delivered thr
 
 ## Useful links on the site
 
-- [Pricing](https://huntersalgo.com/pricing): the plan, billing intervals and trial terms.
+- [Pricing](https://huntersalgo.com/pricing): the plan, billing intervals and refund terms.
 - [Results](https://huntersalgo.com/results): published results. They are hypothetical market replay or backtest results, not live returns.
 - [How to install a NinjaTrader 8 strategy](https://huntersalgo.com/guides/install-ninjatrader-strategy): the full install and activation walkthrough.
 
