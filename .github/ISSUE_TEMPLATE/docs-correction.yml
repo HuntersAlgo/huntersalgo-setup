@@ -1,0 +1,37 @@
+name: Docs correction
+description: Something in the setup guide, FAQ or changelog is wrong, unclear or out of date.
+title: "Docs: "
+labels: ["needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This tracker is public. Do not include your email, licence details, hardware ID, account numbers or screenshots that show them. For help with your own setup, ask in the Discord.
+  - type: dropdown
+    id: page
+    attributes:
+      label: Page
+      options:
+        - docs/setup.md
+        - docs/faq.md
+        - CHANGELOG.md
+        - README.md
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Quote the sentence and say what is wrong with it.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested wording
+      description: Optional.
+  - type: input
+    id: source
+    attributes:
+      label: Where the correct version is
+      description: Optional. A huntersalgo.com page, or the NinjaTrader menu path you followed.

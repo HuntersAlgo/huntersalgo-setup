@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Setup help and questions
+    url: https://huntersalgo.com/discord
+    about: The Discord is the fastest place to ask about installing, configuring or running the software.
+  - name: Licence, account or billing
+    url: https://huntersalgo.com/contact
+    about: Private matters go through the contact page, not a public issue.
