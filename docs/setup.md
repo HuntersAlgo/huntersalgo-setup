@@ -21,11 +21,11 @@ Download the assembly from your dashboard and import it into NinjaTrader 8, or p
 ## Step 2: Run your first backtest
 
 1. Open the NinjaTrader 8 Strategy Analyzer.
-2. Pick the strategy you want to test.
-3. Set commission and slippage to your broker's actual values.
-4. Run a 90-day window.
+2. Pick the strategy and the template you want to test.
+3. To compare with a published trade log, match it first: same instrument, bar size and date range, one contract, commission and slippage off. The V3.2 and V3.1 logs list all of these in [huntersalgo-results](https://github.com/HuntersAlgo/huntersalgo-results).
+4. Run it again with commission and slippage set to your broker's actual values. Judge the strategy on this second run.
 
-The output you see should match the published backtest within tick-data noise. The published results are on the [results page](https://huntersalgo.com/results). They are hypothetical market replay or backtest results, not live returns.
+The first run should match the published log within tick-data noise. The published figures have no costs taken off, so the second run will be lower. The published results are on the [results page](https://huntersalgo.com/results). They are hypothetical market replay or backtest results, not live returns.
 
 - Site guide: [Backtesting vs live trading results](https://huntersalgo.com/guides/backtesting-vs-live-trading-results)
 
@@ -68,7 +68,7 @@ The subscription is sold through Whop, with no free trial. Cancel any time from 
 
 ---
 
-Mirrored from huntersalgo.com on 30 September 2026. The site is the canonical version.
+Mirrored from huntersalgo.com, with later corrections. The site is the canonical version.
 
 Futures trading involves substantial risk of loss and is not suitable for every investor. Past performance is not indicative of future results. HuntersAlgo sells software and does not provide financial advice.
 

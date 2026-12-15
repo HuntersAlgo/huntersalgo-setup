@@ -4,7 +4,37 @@ Every shipped change, dated, with the reason. Post-mortems get the same treatmen
 
 I post every release in the [Discord](https://huntersalgo.com/discord) as it goes out, usually once or twice a month, and answer questions about it there.
 
-Entries are newest first. Each one is tagged as a release, an improvement or infra.
+Entries are newest first. Each one is tagged as a release, an improvement, infra or an announcement. Older entries describe terms as they were at the time, including a free trial that is no longer offered; current terms are on the [pricing page](https://huntersalgo.com/pricing).
+
+<!--
+New entry, newest first. Add it once the change has shipped, with the date it shipped.
+No version number unless the release itself has one (for example a template set or a strategy build).
+
+## Short name of the change
+
+*D Month YYYY, release | improvement | infra | announcement*
+
+What changed and why, in plain words. What a subscriber has to do, if anything.
+
+- [Most relevant page](https://huntersalgo.com/...)
+
+RELEASES.md is separate: release-please writes it from commit messages. See the README.
+-->
+
+## V3.2 templates
+
+*22 November 2026, release*
+
+Sixteen settings templates for strategy build v4.2.0, on HunterKillShot, HunterEMA, HunterFlare, HunterICT, Hunter3BP, HunterGC and HunterBreakOut, each with a micro version that uses one tenth of the full-size dollar limits.
+
+- HunterBreakOut on NQ 60 min is new.
+- HunterGC moves from 1 min to 3 min bars, with entries from 08:30 to 12:00.
+- HunterEMA YM 60 min and HunterKillShot NQ 10 min get entry windows.
+
+The V3.1 templates stay available next to V3.2, and both sets run on v4.2.0. The published V3.2 trade logs cover 1 May to 30 Oct 2026. Those months are inside the data the settings were chosen on, and V3.2 has no holdout year, so they show the settings at their best.
+
+- [Results](https://huntersalgo.com/results)
+- [V3.2 trade logs](https://github.com/HuntersAlgo/huntersalgo-results#v32-templates-22-november-2026)
 
 ## V3.1 templates and account packs
 
@@ -153,4 +183,4 @@ Links:
 
 ---
 
-Mirrored from huntersalgo.com on 30 September 2026. The site is the canonical version.
+Mirrored from huntersalgo.com, with entries to 22 November 2026. The site is the canonical version.

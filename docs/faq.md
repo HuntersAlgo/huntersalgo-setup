@@ -15,7 +15,7 @@ Sections:
 
 ### What is HuntersAlgo?
 
-HuntersAlgo is a suite of automated futures trading strategies built for NinjaTrader 8 and TradingView.
+HuntersAlgo is a suite of automated futures trading strategies for NinjaTrader 8, with TradingView versions of selected strategies.
 
 The library covers band breakouts, Nadaraya-Watson kernel regression, EMA trend, momentum, ICT liquidity sweeps and opening-range logic. It is built for NQ, ES, GC and SI, with several strategies that run on any liquid future.
 
@@ -32,6 +32,9 @@ Several run on any liquid futures contract. Each strategy page on the site lists
 
 ### What strategies are available?
 
+Fourteen strategies ship in the NinjaTrader 8 suite:
+
+- The Philosophers: two session-based NQ and ES strategies, Shake.Plato for the New York open and Shake.Aristotle for the afternoon. Developed by ShakeMyShaft, published by HuntersAlgo
 - HunterML: machine-learning-tuned NQ futures
 - HunterBreakOut: band breakout
 - HunterGC: gold-specific NW kernel
@@ -149,7 +152,7 @@ Combined strategies can increase account exposure, so check position limits and 
 
 ---
 
-Mirrored from huntersalgo.com on 30 September 2026. The site is the canonical version.
+Mirrored from huntersalgo.com, with later corrections. The site is the canonical version.
 
 Futures trading involves substantial risk of loss and is not suitable for every investor. Past performance is not indicative of future results. HuntersAlgo sells software and does not provide financial advice.
 
