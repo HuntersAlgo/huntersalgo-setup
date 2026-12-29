@@ -17,7 +17,7 @@ Sections:
 
 HuntersAlgo is a suite of automated futures trading strategies for NinjaTrader 8, with TradingView versions of selected strategies.
 
-The library covers band breakouts, Nadaraya-Watson kernel regression, EMA trend, momentum, ICT liquidity sweeps and opening-range logic. It is built for NQ, ES, GC and SI, with several strategies that run on any liquid future.
+The library covers band breakouts, Nadaraya-Watson kernel regression, EMA trend, ICT liquidity sweeps and 3-bar play. It is built for NQ, ES and GC, with several strategies that run on any liquid future.
 
 ### Which markets are supported?
 
@@ -26,27 +26,22 @@ Most strategies are built for one of these:
 - NQ (E-mini Nasdaq-100)
 - ES (E-mini S&P 500)
 - GC (Gold)
-- SI (Silver)
 
 Several run on any liquid futures contract. Each strategy page on the site lists its markets.
 
 ### What strategies are available?
 
-Fourteen strategies ship in the NinjaTrader 8 suite:
+Ten strategies ship in the NinjaTrader 8 suite:
 
 - The Philosophers: two session-based NQ and ES strategies, Shake.Plato for the New York open and Shake.Aristotle for the afternoon. Developed by ShakeMyShaft, published by HuntersAlgo
 - HunterML: machine-learning-tuned NQ futures
 - HunterBreakOut: band breakout
 - HunterGC: gold-specific NW kernel
-- HunterNova: momentum
 - HunterEMA: EMA crossover
-- HunterSI: silver-tuned
 - HunterICT: ICT liquidity model
 - HunterKillShot: liquidity sweep
-- HunterORB: opening range breakout
 - HunterFlare: multi-EMA trend
 - Hunter3BP: 3-bar play
-- HunterASO: Absolute Strength Oscillator
 
 ### Do I need prior trading experience?
 
